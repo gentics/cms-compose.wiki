@@ -22,9 +22,7 @@ Sometimes, the Apache process fails to restart in the *cms* container. At the mo
 
 ### Full hard disk
 
-Containers fail to start when your hard disk is full.
-
-Be sure that you have sufficient disk space.
+Containers fail to start when your hard disk is full. Be sure that you have sufficient disk space.
 
 ### The container "elastic" doesn't start
 
