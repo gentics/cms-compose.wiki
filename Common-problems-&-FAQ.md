@@ -33,7 +33,7 @@ Be sure that you have enough memory (default setting is 2GB) available on your s
 
 # FAQ
 
-## How do I reset the data?
+## How do I reset the CMS?
 
 * `docker-compose down`
 * Delete all files in cms/dbfiles/
