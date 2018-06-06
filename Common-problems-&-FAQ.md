@@ -20,6 +20,10 @@ If the database was deleted, make sure to delete all files in cms/dbfiles/, beca
 
 Sometimes, the Apache process fails to restart in the *cms* container. At the moment we do not know what causes this. It seems to be Docker bug.
 
+You can check this with `docker-compose exec cms bash` and then `supervisorctl status`.
+
+If service apache2 is not running and service tomcat keeps restarting, you can probably fix this with `supervisorctl start apache2`.
+
 ### Full hard disk
 
 Containers fail to start when your hard disk is full. Be sure that you have sufficient disk space.
