@@ -12,6 +12,8 @@ You can check this by executing `docker-compose exec db sh` and `stat /docker-en
 
 If this folder is empty, Docker failed to create the mount for it. Make sure that Docker can access your hard drive. If you are in a Windows domain, make sure that the password of your windows user has not expired. You might have to re-enter it.
 
+Check the log file with `docker-compose logs db`. If it says "Installation of system tables failed!", add the line `innodb_flush_method=O_DSYNC` in *db/conf.d/mysqld.cnf*. Delete old files in *db/data* directory and run `docker-compose up -d` again (see https://github.com/docker-library/mariadb/issues/38).
+
 ### The database structure can't be created
  
 If the database was deleted, make sure to delete all files in cms/dbfiles/, because the database import will fail when this folder is not empty.
