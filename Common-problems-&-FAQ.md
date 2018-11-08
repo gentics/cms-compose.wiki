@@ -34,6 +34,10 @@ Containers fail to start when your hard disk is full. Be sure that you have suff
 
 Be sure that you have enough memory (default setting is 2GB) available on your system. When using Virtualbox, it might be necessary to give the Virtual box container more memory.
 
+### max virtual memory areas vm.max_map_count [65530] is too low ###
+
+See: https://www.elastic.co/guide/en/elasticsearch/reference/current/vm-max-map-count.html
+
 
 # FAQ
 
