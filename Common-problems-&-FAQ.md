@@ -38,6 +38,13 @@ Be sure that you have enough memory (default setting is 2GB) available on your s
 
 See: https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html#docker-cli-run-prod-mode
 
+### command xyz returned a non-zero code:127
+
+This error means that a command (or shebang interpreter in a shell script) was not found.
+
+Most times this is caused by cloning the GIT repository with windows line endings. This breaks the linux shell scripts. However this can be fixed easily by running `git config --global core.autocrlf input` before cloning the GIT repository.
+
+If it's already broken, you can also try to convert the windows line endings of all *.sh files. You maybe have to rebuild the docker images with `docker-compose build --no-cache` afterwards.
 
 # FAQ
 
